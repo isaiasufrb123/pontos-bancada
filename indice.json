@@ -1,5 +1,5 @@
 {
-    "atualizado":  "2026-12-17 16:43",
+    "atualizado":  "2026-12-17 16:48",
     "pontos":  [
                    {
                        "id":  "lg-k40-lm-x420bmw-tx",
@@ -11,16 +11,24 @@
                        "acesso":  "pad / test point visível",
                        "tensao":  "1,8 V",
                        "baud":  "não se aplica / não sei",
-                       "obs":  "Ponto redondo logo abaixo da escrita \"TX\", no canto direito ao lado do CI; o ponto vizinho à direita é o RX. Sem bateria, o boot para no LK e desliga (não acha o NTC): com 10 kΩ entre o pino NTC e o GND, passa do LK e vai ao kernel.",
+                       "obs":  "Pontos redondos logo abaixo das escritas \"TX\" e \"RX\", no canto direito ao lado do CI. Sem bateria, o boot para no LK e desliga (não acha o NTC): com 10 kΩ entre o pino NTC e o GND, passa do LK e vai ao kernel.",
                        "autor":  "Isaías",
                        "data":  "2026-12-17",
                        "foto":  "fotos/lg-k40-lm-x420bmw-tx.jpg",
-                       "v":  "20261217164358",
+                       "orig":  "fotos/lg-k40-lm-x420bmw-tx_orig.jpg",
+                       "v":  "20261217164838",
                        "marcas":  [
                                       {
                                           "x":  0.632,
                                           "y":  0.622,
-                                          "a":  135
+                                          "a":  135,
+                                          "t":  "TX"
+                                      },
+                                      {
+                                          "x":  0.668,
+                                          "y":  0.632,
+                                          "a":  90,
+                                          "t":  "RX"
                                       }
                                   ]
                    }
